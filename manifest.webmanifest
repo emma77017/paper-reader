@@ -1,0 +1,16 @@
+{
+  "name": "Paper Reader",
+  "short_name": "Paper Reader",
+  "id": "paper-reader",
+  "description": "Listen to papers and PDFs — reads the title and body, skips references and acknowledgments.",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F4F0",
+  "theme_color": "#3141D6",
+  "icons": [
+    { "src": "icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
